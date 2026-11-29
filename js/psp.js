@@ -3120,4 +3120,177 @@ const pspApps = [
     ],
   },
 },
+// Directorios PSP
+{
+    console: "PSP",
+    name: "Directorios PSP",
+    image: "img/PSP/Directorios.jpg",
+
+    description:
+        "Referencia de las carpetas utilizadas por PSP para juegos, homebrew, emuladores, multimedia y partidas guardadas.",
+
+    guide: {
+        function:
+            "Permite identificar la estructura de carpetas utilizada por la PSP para aplicaciones, juegos, plugins, emuladores y contenido multimedia.",
+
+        compatibility: {
+            "PSP 1000": "✅ Compatible",
+            "PSP 2000": "✅ Compatible",
+            "PSP 3000": "✅ Compatible",
+            "PSP Go": "✅ Compatible",
+            "PSP Street": "✅ Compatible"
+        },
+
+        requirements: [
+            "Memory Stick Pro Duo o almacenamiento PSP Go.",
+            "Acceso USB o lector de tarjetas.",
+            "Opcional: Custom Firmware para homebrew."
+        ],
+
+        installation: [
+            "Conectar la PSP por USB.",
+            "Abrir la unidad de almacenamiento.",
+            "Copiar los archivos a la carpeta correspondiente."
+        ],
+
+        usage:
+            "Las carpetas se utilizan para juegos, aplicaciones, emuladores, plugins, música, vídeos y partidas guardadas.",
+
+        notes:
+            "Algunas carpetas son creadas automáticamente por el sistema. Otras aparecen al instalar aplicaciones o Custom Firmware.",
+
+        details: [
+
+            {
+                title: "Carpetas principales de PSP",
+                description:
+                    "Directorios generados por el sistema.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["PSP/GAME", "Homebrew y aplicaciones"],
+                        ["PSP/SAVEDATA", "Partidas guardadas"],
+                        ["PSP/PHOTO", "Fotografías"],
+                        ["PSP/MUSIC", "Música"],
+                        ["PSP/VIDEO", "Vídeos"],
+                        ["PSP/THEME", "Temas PTF"],
+                        ["PSP/COMMON", "Datos compartidos por aplicaciones"]
+                    ]
+                }
+            },
+
+            {
+                title: "Juegos PSP",
+                description:
+                    "Ubicación de copias de seguridad y juegos.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["ISO", "Juegos PSP en formato ISO"],
+                        ["PSP/GAME", "Juegos PSN y homebrew"],
+                        ["VIDEO", "UMD Video convertidos"]
+                    ]
+                }
+            },
+
+            {
+                title: "Juegos de PlayStation 1",
+                description:
+                    "Ubicación utilizada por POPS.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["PSP/GAME", "EBOOT.PBP de PS1"],
+                        ["PSP/SAVEDATA", "Tarjetas virtuales y partidas"]
+                    ]
+                }
+            },
+
+            {
+                title: "Plugins",
+                description:
+                    "Directorios utilizados por los Custom Firmware.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["seplugins", "Plugins PSP"],
+                        ["vsh.txt", "Plugins para el XMB"],
+                        ["game.txt", "Plugins para juegos PSP"],
+                        ["pops.txt", "Plugins para juegos PS1"]
+                    ]
+                }
+            },
+
+            {
+                title: "Emuladores",
+                description:
+                    "Organización recomendada para ROMs.",
+
+                items: [
+                    "Atari 2600",
+                    "Game Boy",
+                    "Game Boy Color",
+                    "Game Boy Advance",
+                    "NES",
+                    "SNES",
+                    "Master System",
+                    "Game Gear",
+                    "Mega Drive",
+                    "Neo Geo",
+                    "MAME",
+                    "PC Engine",
+                    "Nintendo 64"
+                ]
+            },
+
+            {
+                title: "Contenido Multimedia",
+                description:
+                    "Directorios utilizados por el sistema PSP.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["MUSIC", "Música"],
+                        ["PICTURE", "Imágenes"],
+                        ["VIDEO", "Vídeos"],
+                        ["MP_ROOT", "Vídeos y música compatibles con PSP"]
+                    ]
+                }
+            },
+
+            {
+                title: "PSP Go",
+                description:
+                    "Particularidades del almacenamiento interno.",
+
+                items: [
+                    "Puede utilizar almacenamiento interno además de Memory Stick M2.",
+                    "Las carpetas son prácticamente idénticas a las de otros modelos.",
+                    "Los plugins pueden utilizar rutas ef0: en lugar de ms0:.",
+                    "Los juegos ISO pueden almacenarse en la memoria interna."
+                ]
+            },
+
+            {
+                title: "Sistema de archivos recomendado",
+                description:
+                    "Formato compatible con PSP.",
+
+                items: [
+                    "✅ FAT32.",
+                    "✅ Compatible con todos los modelos PSP.",
+                    "✅ Compatible con juegos ISO, homebrew y plugins.",
+                    "⚠️ exFAT no es compatible con PSP.",
+                    "⚠️ NTFS no es compatible con PSP."
+                ]
+            }
+
+        ]
+    }
+}
 ];

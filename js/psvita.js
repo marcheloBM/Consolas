@@ -4896,4 +4896,172 @@ const psvitaApps = [
     ],
   },
 },
+// Directorios PS Vita
+{
+    console: "PS Vita",
+    name: "Directorios PS Vita (Memoria Sony y SD2Vita)",
+    image: "img/PSVITA/Directorios.jpg",
+
+    description:
+        "Referencia de las carpetas más utilizadas en tarjetas de memoria oficiales, SD2Vita y almacenamiento interno de PS Vita.",
+
+    guide: {
+        function:
+            "Permite identificar los directorios utilizados por aplicaciones, juegos, emuladores, copias de seguridad y contenido multimedia en PlayStation Vita.",
+
+        compatibility: {
+            "Memoria Oficial": "✅ Compatible",
+            "SD2Vita": "✅ Compatible",
+            "PS Vita 1000": "✅ Compatible",
+            "PS Vita 2000": "✅ Compatible",
+            "VitaShell": "✅ Compatible"
+        },
+
+        requirements: [
+            "PS Vita con VitaShell.",
+            "Memoria oficial Sony o SD2Vita.",
+            "Acceso a ux0:, uma0: o imc0:."
+        ],
+
+        installation: [
+            "Acceder al sistema mediante VitaShell.",
+            "Identificar la unidad utilizada por la consola.",
+            "Copiar los archivos a la carpeta correspondiente."
+        ],
+
+        usage:
+            "Las mismas carpetas pueden encontrarse en ux0:, uma0: o imc0:, dependiendo de cómo esté configurado el almacenamiento.",
+
+        notes:
+            "ux0: suele ser la unidad principal donde se instalan juegos y aplicaciones. En configuraciones SD2Vita normalmente la microSD se monta como ux0:.",
+
+        details: [
+
+            {
+                title: "Unidades de almacenamiento",
+                description:
+                    "Ubicaciones más comunes en PS Vita.",
+
+                table: {
+                    headers: ["Unidad", "Descripción"],
+                    rows: [
+                        ["ux0:", "Almacenamiento principal"],
+                        ["uma0:", "Almacenamiento secundario"],
+                        ["imc0:", "Memoria interna de Vita 2000"],
+                        ["ur0:", "Configuración del sistema"]
+                    ]
+                }
+            },
+
+            {
+                title: "Aplicaciones y juegos",
+                description:
+                    "Carpetas utilizadas por el sistema y homebrew.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["app", "Juegos y aplicaciones instaladas"],
+                        ["patch", "Actualizaciones de juegos"],
+                        ["addcont", "DLC y contenido adicional"],
+                        ["license", "Licencias de aplicaciones"],
+                        ["user", "Datos de usuario"]
+                    ]
+                }
+            },
+
+            {
+                title: "Homebrew",
+                description:
+                    "Directorios utilizados por aplicaciones caseras.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["data", "Datos de aplicaciones homebrew"],
+                        ["tai", "Plugins y configuración"],
+                        ["vpk", "Instaladores VPK"],
+                        ["pkgj", "Contenido utilizado por PKGj"]
+                    ]
+                }
+            },
+
+            {
+                title: "RetroArch",
+                description:
+                    "Estructura básica recomendada para RetroArch.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["assets", "Recursos de interfaz"],
+                        ["playlists", "Listas de juegos"],
+                        ["roms", "ROMs y juegos"],
+                        ["thumbnails", "Carátulas"],
+                        ["retroarch.cfg", "Configuración principal"]
+                    ]
+                }
+            },
+
+            {
+                title: "Sistemas RetroArch",
+                description:
+                    "Organización recomendada de la carpeta roms.",
+
+                items: [
+                    "Atari 2600",
+                    "Atari 7800",
+                    "Atari Lynx",
+                    "Game Boy",
+                    "Game Boy Color",
+                    "Game Boy Advance",
+                    "NES",
+                    "SNES",
+                    "Nintendo 64",
+                    "Virtual Boy",
+                    "Master System",
+                    "Game Gear",
+                    "Mega Drive",
+                    "Mega CD",
+                    "Neo Geo",
+                    "Neo Geo Pocket",
+                    "PC Engine",
+                    "TurboGrafx-16",
+                    "WonderSwan"
+                ]
+            },
+
+            {
+                title: "Contenido multimedia",
+                description:
+                    "Directorios utilizados por PS Vita.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["music", "Archivos de música"],
+                        ["picture", "Imágenes"],
+                        ["video", "Vídeos"],
+                        ["download", "Descargas"]
+                    ]
+                }
+            },
+
+            {
+                title: "Configuraciones habituales",
+                description:
+                    "Ejemplos según el almacenamiento utilizado.",
+
+                items: [
+                    "PS Vita sin SD2Vita: ux0: normalmente corresponde a la memoria Sony.",
+                    "PS Vita con SD2Vita: ux0: normalmente corresponde a la microSD.",
+                    "La memoria Sony suele pasar a uma0: cuando se usa SD2Vita.",
+                    "En PS Vita 2000 la memoria interna suele aparecer como imc0:.",
+                    "La carpeta ur0: normalmente contiene los plugins y configuraciones más importantes."
+                ]
+            }
+
+        ]
+    }
+}
 ];

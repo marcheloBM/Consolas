@@ -4466,4 +4466,128 @@ const ps2Apps = [
       ],
     },
   },
+  // Directorios PS2
+  {
+    console: "PS2",
+    name: "Directorios USB PS2",
+    image: "img/PS2/Directorios.jpg",
+
+    description:
+        "Referencia de las carpetas utilizadas por OPL y aplicaciones homebrew en dispositivos USB, HDD USB, MX4SIO y MMCE.",
+
+    guide: {
+        function:
+            "Permite identificar las carpetas utilizadas para juegos, aplicaciones, carátulas, temas, partidas y contenido adicional en dispositivos FAT32 o exFAT compatibles con PS2.",
+
+        compatibility: {
+            "USB": "✅ Compatible",
+            "MX4SIO": "✅ Compatible",
+            "MMCE": "✅ Compatible",
+            "HDD USB": "✅ Compatible",
+            "OPL": "✅ Compatible"
+        },
+
+        requirements: [
+            "Dispositivo USB, MX4SIO o MMCE.",
+            "Formato FAT32 o exFAT según el homebrew utilizado.",
+            "Open PS2 Loader (OPL)."
+        ],
+
+        installation: [
+            "Crear las carpetas necesarias en la raíz del dispositivo.",
+            "Copiar los juegos o archivos según corresponda.",
+            "Actualizar la lista de juegos desde OPL."
+        ],
+
+        usage:
+            "Cada carpeta posee una función específica dentro del ecosistema PS2 y puede ser utilizada por OPL, POPStarter o aplicaciones homebrew.",
+
+        notes:
+            "No todas las carpetas son obligatorias. Algunas solamente se utilizan para funciones específicas como POPStarter, VMC o temas de OPL.",
+
+        details: [
+
+            {
+                title: "Carpetas principales",
+                description:
+                    "Directorios utilizados habitualmente por OPL y aplicaciones PS2.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["APPS", "Aplicaciones homebrew"],
+                        ["ART", "Carátulas y miniaturas"],
+                        ["CD", "Juegos PS2 en formato CD"],
+                        ["CFG", "Configuración de juegos"],
+                        ["CHT", "Trucos en formato CHT"],
+                        ["DVD", "Juegos PS2 en formato DVD"],
+                        ["LNG", "Idiomas adicionales"],
+                        ["THM", "Temas para OPL"],
+                        ["VMC", "Tarjetas de memoria virtuales"],
+                        ["MemoryCards", "Partidas y memorias utilizadas por algunas aplicaciones"]
+                    ]
+                }
+            },
+
+            {
+                title: "Carpetas POPStarter",
+                description:
+                    "Directorios utilizados para juegos de PlayStation 1.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["POPS", "Juegos de PS1 para POPStarter"],
+                        ["POPS/PS1", "Memoria virtual PS1"],
+                        ["POPS/PS2", "Memoria virtual PS2"]
+                    ]
+                }
+            },
+
+            {
+                title: "Memorias virtuales MMCE",
+                description:
+                    "Ubicación de las memorias virtuales utilizadas por PSXMemCard Gen2.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        ["PS1/BOOT", "Memorias virtuales PS1"],
+                        ["PS2/BOOT", "Memorias virtuales PS2"]
+                    ]
+                }
+            },
+
+            {
+                title: "Contenido adicional",
+                description:
+                    "Carpetas opcionales utilizadas por aplicaciones específicas.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["SD2Cloud", "Datos utilizados por SD2Cloud"],
+                        ["LNG", "Archivos de idioma"],
+                        ["CHT", "Base de datos de trucos"]
+                    ]
+                }
+            },
+
+            {
+                title: "Sistema de archivos recomendado",
+                description:
+                    "Los formatos más utilizados actualmente en PS2.",
+
+                items: [
+                    "✅ FAT32: máxima compatibilidad con OPL.",
+                    "✅ exFAT: compatible con versiones modernas de OPL.",
+                    "✅ MX4SIO y MMCE funcionan correctamente en FAT32.",
+                    "✅ Recomendado usar clúster de 32 KB o superior.",
+                    "⚠️ NTFS no es recomendado para uso general."
+                ]
+            }
+
+        ]
+    }
+}
 ];
