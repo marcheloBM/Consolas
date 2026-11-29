@@ -12518,5 +12518,163 @@ const ps4Apps = [
 
         ]
     }
+},
+// Save Data PS4
+{
+    console: "PS4",
+    name: "Save Data PS4",
+    image: "img/PS4/SaveData.jpg",
+
+    description:
+        "Ubicación de partidas guardadas, respaldos USB y datos de usuario utilizados por PlayStation 4.",
+
+    guide: {
+        function:
+            "Permite localizar, respaldar y restaurar partidas guardadas de PlayStation 4 mediante almacenamiento USB o acceso al sistema.",
+
+        compatibility: {
+            "Firmware Oficial": "✅ Compatible",
+            "GoldHEN": "✅ Compatible",
+            "USB": "✅ Compatible",
+            "Apollo Save Tool": "✅ Compatible"
+        },
+
+        requirements: [
+            "PS4 con acceso a almacenamiento USB.",
+            "Dispositivo USB FAT32 o exFAT.",
+            "Opcional: FTP o explorador de archivos."
+        ],
+
+        installation: [
+            "Conectar un dispositivo USB.",
+            "Copiar las partidas mediante las opciones del sistema o herramientas compatibles.",
+            "Guardar una copia adicional en PC."
+        ],
+
+        usage:
+            "Permite realizar respaldos de partidas guardadas y restaurarlas posteriormente.",
+
+        notes:
+            "Es recomendable mantener varias copias de seguridad antes de actualizar firmware, reinstalar el sistema o reemplazar el disco duro.",
+
+        details: [
+
+            {
+                title: "Partidas Guardadas PS4",
+                description:
+                    "Ubicación principal de los datos de guardado.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "/user/home/12926a70/savedata",
+                            "Partidas guardadas de PS4"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Respaldo USB",
+                description:
+                    "Directorios utilizados al exportar datos desde PlayStation 4.",
+
+                table: {
+                    headers: ["Ruta USB", "Descripción"],
+                    rows: [
+                        [
+                            "PS4/SAVEDATA",
+                            "Partidas exportadas por la consola"
+                        ],
+                        [
+                            "PS4/EXPORT/BACKUP",
+                            "Copias de seguridad completas"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Contenido incluido en los respaldos",
+                description:
+                    "Datos que normalmente pueden protegerse mediante copia de seguridad.",
+
+                items: [
+                    "Partidas guardadas.",
+                    "Perfiles de usuario compatibles.",
+                    "Configuraciones de algunas aplicaciones.",
+                    "Datos de juegos compatibles.",
+                    "Información de aplicaciones compatibles."
+                ]
+            },
+
+            {
+                title: "Aplicaciones compatibles",
+                description:
+                    "Herramientas útiles para gestionar partidas.",
+
+                items: [
+                    "Apollo Save Tool",
+                    "FTP Server",
+                    "PS4 Explorer",
+                    "GoldHEN",
+                    "File Browser"
+                ]
+            },
+
+            {
+                title: "Ubicaciones relacionadas",
+                description:
+                    "Directorios frecuentemente utilizados junto con las partidas.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "PS4/SHARE/Screenshots",
+                            "Capturas de pantalla"
+                        ],
+                        [
+                            "PS4/SHARE/Video Clips",
+                            "Vídeos grabados"
+                        ],
+                        [
+                            "PS4/EXPORT/BACKUP",
+                            "Respaldos completos"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Procedimiento recomendado",
+                description:
+                    "Buenas prácticas para conservar las partidas.",
+
+                items: [
+                    "✅ Mantener un respaldo en USB.",
+                    "✅ Mantener una segunda copia en PC.",
+                    "✅ Verificar la restauración antes de eliminar el respaldo original.",
+                    "✅ Guardar respaldos antes de cambiar el disco duro.",
+                    "✅ Guardar respaldos antes de actualizar el sistema."
+                ]
+            },
+
+            {
+                title: "Formato recomendado",
+                description:
+                    "Sistemas de archivos utilizados habitualmente.",
+
+                items: [
+                    "✅ exFAT recomendado.",
+                    "✅ FAT32 compatible.",
+                    "✅ Compatible con capturas y partidas.",
+                    "⚠️ FAT32 limita los archivos a 4 GB."
+                ]
+            }
+
+        ]
+    }
 }
 ];

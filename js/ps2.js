@@ -4589,5 +4589,172 @@ const ps2Apps = [
 
         ]
     }
+},
+// Save Data PS2
+{
+    console: "PS2",
+    name: "Save Data PS2",
+    image: "img/PS2/SaveData.jpg",
+
+    description:
+        "Ubicación de partidas guardadas, tarjetas de memoria virtuales y respaldos utilizados en PlayStation 2.",
+
+    guide: {
+        function:
+            "Permite localizar, respaldar y restaurar partidas guardadas de PS2 y PS1 utilizando Memory Cards físicas, VMC o dispositivos MMCE.",
+
+        compatibility: {
+            "Memory Card": "✅ Compatible",
+            "OPL VMC": "✅ Compatible",
+            "MMCE": "✅ Compatible",
+            "PSxMemCard Gen2": "✅ Compatible",
+            "uLaunchELF": "✅ Compatible"
+        },
+
+        requirements: [
+            "Memory Card física o dispositivo de almacenamiento.",
+            "uLaunchELF recomendado para copias de seguridad.",
+            "OPL para uso de VMC.",
+            "MMCE opcional para memorias virtuales."
+        ],
+
+        installation: [
+            "Insertar la tarjeta de memoria o dispositivo de almacenamiento.",
+            "Acceder mediante uLaunchELF u OPL.",
+            "Copiar o restaurar los archivos según corresponda."
+        ],
+
+        usage:
+            "Las partidas pueden almacenarse en tarjetas físicas, tarjetas virtuales o dispositivos externos dependiendo del método utilizado.",
+
+        notes:
+            "Se recomienda mantener copias de seguridad periódicas de las partidas importantes para evitar pérdidas de datos.",
+
+        details: [
+
+            {
+                title: "Memory Card Física",
+                description:
+                    "Ubicación tradicional de las partidas guardadas.",
+
+                table: {
+                    headers: ["Elemento", "Descripción"],
+                    rows: [
+                        ["mc0:/", "Ranura Memory Card 1"],
+                        ["mc1:/", "Ranura Memory Card 2"],
+                        ["BADATA-SYSTEM", "Configuración PS2 NTSC"],
+                        ["BEDATA-SYSTEM", "Configuración PS2 PAL"],
+                        ["BIDATA-SYSTEM", "Configuración PS2 NTSC-J"]
+                    ]
+                }
+            },
+
+            {
+                title: "Partidas de Juegos",
+                description:
+                    "Cada juego crea un directorio propio.",
+
+                table: {
+                    headers: ["Ejemplo", "Descripción"],
+                    rows: [
+                        ["BASLUS-XXXXX", "Juego región USA"],
+                        ["BESLES-XXXXX", "Juego región PAL"],
+                        ["BISLPM-XXXXX", "Juego región Japón"],
+                        ["BSCES-XXXXX", "Juego PlayStation exclusivo"]
+                    ]
+                }
+            },
+
+            {
+                title: "Tarjetas Virtuales OPL (VMC)",
+                description:
+                    "Memorias virtuales utilizadas por Open PS2 Loader.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        ["VMC/", "Carpeta de memorias virtuales"],
+                        ["NombreJuego_0.bin", "Memory Card Slot 1"],
+                        ["NombreJuego_1.bin", "Memory Card Slot 2"]
+                    ]
+                }
+            },
+
+            {
+                title: "MMCE y PsxMemCard Gen2",
+                description:
+                    "Tarjetas virtuales almacenadas en dispositivos MMCE.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        ["PS1/BOOT/", "Memorias virtuales PS1"],
+                        ["PS2/BOOT/", "Memorias virtuales PS2"]
+                    ]
+                }
+            },
+
+            {
+                title: "Respaldo mediante uLaunchELF",
+                description:
+                    "Método recomendado para guardar copias de seguridad.",
+
+                items: [
+                    "Copiar partidas desde mc0:/ o mc1:/",
+                    "Guardar copias en USB.",
+                    "Guardar copias en HDD.",
+                    "Guardar copias en MX4SIO.",
+                    "Guardar copias en MMCE."
+                ]
+            },
+
+            {
+                title: "Aplicaciones compatibles",
+                description:
+                    "Herramientas útiles para administrar partidas.",
+
+                items: [
+                    "uLaunchELF",
+                    "wLaunchELF",
+                    "Open PS2 Loader",
+                    "Memory Card Annihilator",
+                    "Apollo Save Tool PS2",
+                    "PsxMemCard Gen2"
+                ]
+            },
+
+            {
+                title: "Tipos de almacenamiento",
+                description:
+                    "Ubicaciones habituales para guardar respaldos.",
+
+                table: {
+                    headers: ["Ubicación", "Uso"],
+                    rows: [
+                        ["USB", "Copias de seguridad"],
+                        ["MX4SIO", "Respaldo y transferencia"],
+                        ["MMCE", "Memorias virtuales"],
+                        ["HDD Interno", "Respaldo permanente"],
+                        ["Memory Card", "Guardado normal"]
+                    ]
+                }
+            },
+
+            {
+                title: "Recomendaciones",
+                description:
+                    "Buenas prácticas para proteger las partidas.",
+
+                items: [
+                    "✅ Mantener varias copias de seguridad.",
+                    "✅ Verificar las partidas después de copiarlas.",
+                    "✅ Respaldar la carpeta completa del juego.",
+                    "✅ Conservar una copia en PC.",
+                    "✅ Utilizar nombres descriptivos para respaldos."
+                ]
+            }
+
+        ]
+    }
 }
 ];

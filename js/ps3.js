@@ -9105,10 +9105,181 @@ const ps3Apps = [
 
         ]
     }
-}
+},
+// Save Data PS3
+{
+    console: "PS3",
+    name: "Save Data PS3",
+    image: "img/PS3/SaveData.jpg",
+
+    description:
+        "Ubicación de partidas guardadas, tarjetas virtuales y respaldos utilizados por PlayStation 3.",
+
+    guide: {
+        function:
+            "Permite localizar, respaldar y restaurar partidas guardadas de PS3, PSP, PS1 y PS2 almacenadas en la consola.",
+
+        compatibility: {
+            "Firmware Oficial": "✅ Compatible",
+            "HEN": "✅ Compatible",
+            "CFW": "✅ Compatible",
+            "Apollo Save Tool": "✅ Compatible",
+            "webMAN MOD": "✅ Compatible"
+        },
+
+        requirements: [
+            "PS3 con acceso al almacenamiento interno.",
+            "Administrador de archivos o FTP.",
+            "Dispositivo USB para respaldos."
+        ],
+
+        installation: [
+            "Acceder al almacenamiento interno mediante FTP o administrador de archivos.",
+            "Copiar las carpetas de guardado a un USB o PC.",
+            "Restaurar las carpetas cuando sea necesario."
+        ],
+
+        usage:
+            "Las partidas guardadas pueden copiarse manualmente o mediante herramientas como Apollo Save Tool.",
+
+        notes:
+            "Se recomienda mantener varias copias de seguridad de las partidas importantes antes de modificar el sistema o cambiar el disco duro.",
+
+        details: [
+
+            {
+                title: "Partidas Guardadas de PS3",
+                description:
+                    "Ubicación principal de los save data de PlayStation 3.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "/dev_hdd0/home/00000001/savedata",
+                            "Partidas guardadas de PS3"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Partidas PSP",
+                description:
+                    "Datos guardados utilizados por juegos y minis de PSP.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "/dev_hdd0/home/00000001/minis_savedata",
+                            "Partidas guardadas de PSP"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Tarjetas Virtuales PS1",
+                description:
+                    "Memorias virtuales utilizadas por juegos de PlayStation 1.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "/dev_hdd0/savedata/vmc",
+                            "Tarjetas de memoria virtuales PS1"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Partidas PS2",
+                description:
+                    "Datos utilizados por PS2 Classics y PS2 Classics Placeholder.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "/dev_hdd0/home/00000001/ps2emu2_savedata",
+                            "Partidas guardadas de PS2"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Respaldo mediante USB",
+                description:
+                    "Ubicación utilizada por la consola para exportar partidas.",
+
+                table: {
+                    headers: ["Ruta USB", "Descripción"],
+                    rows: [
+                        [
+                            "PS3/EXPORT",
+                            "Copias de seguridad"
+                        ],
+                        [
+                            "PS3/SAVEDATA",
+                            "Partidas exportadas de PS3"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Aplicaciones compatibles",
+                description:
+                    "Herramientas útiles para administrar save data.",
+
+                items: [
+                    "Apollo Save Tool",
+                    "webMAN MOD",
+                    "multiMAN",
+                    "IRISMAN",
+                    "FTP Server",
+                    "File Manager"
+                ]
+            },
+
+            {
+                title: "Contenido que puede respaldarse",
+                description:
+                    "Tipos de datos soportados.",
+
+                items: [
+                    "✅ Partidas de PS3",
+                    "✅ Partidas de PSP",
+                    "✅ Tarjetas virtuales PS1",
+                    "✅ Partidas de PS2 Classics",
+                    "✅ Datos de usuario",
+                    "✅ Configuraciones compatibles"
+                ]
+            },
+
+            {
+                title: "Recomendaciones",
+                description:
+                    "Buenas prácticas para conservar partidas.",
+
+                items: [
+                    "✅ Mantener un respaldo en PC.",
+                    "✅ Mantener un respaldo en USB.",
+                    "✅ Respaldar antes de cambiar el disco duro.",
+                    "✅ Respaldar antes de actualizar HEN o CFW.",
+                    "✅ Verificar la integridad de las partidas restauradas."
+                ]
+            }
+
+        ]
+    }
+},
   //Falta
   //06- FTP - Retro Online - UMS
   //08- SABÍAS QUE EL SERIAL de tu PS3 TE PUEDE SERVIR PARA ALGO
-  //SaveData Consolas PS1 a PS3
   //Compatividad PS1,PS2,PSP Revisar si es necesario
 ];

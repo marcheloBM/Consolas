@@ -3292,5 +3292,173 @@ const pspApps = [
 
         ]
     }
+},
+// Save Data PSP
+{
+    console: "PSP",
+    name: "Save Data PSP",
+    image: "img/PSP/SaveData.jpg",
+
+    description:
+        "Ubicación de partidas guardadas, tarjetas virtuales de PS1 y respaldos utilizados en PSP.",
+
+    guide: {
+        function:
+            "Permite localizar, respaldar y restaurar partidas guardadas de PSP y PlayStation 1 almacenadas en la Memory Stick o memoria interna.",
+
+        compatibility: {
+            "PSP 1000": "✅ Compatible",
+            "PSP 2000": "✅ Compatible",
+            "PSP 3000": "✅ Compatible",
+            "PSP Go": "✅ Compatible",
+            "Custom Firmware": "✅ Compatible"
+        },
+
+        requirements: [
+            "Memory Stick o memoria interna PSP Go.",
+            "Cable USB o lector de tarjetas.",
+            "Opcional: Custom Firmware."
+        ],
+
+        installation: [
+            "Conectar la PSP al PC mediante USB.",
+            "Acceder a la Memory Stick.",
+            "Copiar las carpetas de guardado a una ubicación segura."
+        ],
+
+        usage:
+            "Permite realizar copias de seguridad y restaurar partidas guardadas de PSP y juegos de PlayStation 1.",
+
+        notes:
+            "Se recomienda conservar siempre una copia de seguridad antes de modificar, formatear o actualizar la consola.",
+
+        details: [
+
+            {
+                title: "Partidas Guardadas PSP",
+                description:
+                    "Ubicación principal de los save data.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "PSP/SAVEDATA",
+                            "Partidas guardadas de PSP"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Juegos PS1 (POPS)",
+                description:
+                    "Datos utilizados por los juegos de PlayStation 1.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "PSP/SAVEDATA",
+                            "Tarjetas virtuales y partidas de PS1"
+                        ],
+                        [
+                            "PSP/GAME",
+                            "EBOOT.PBP de juegos PS1"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "CWCheat",
+                description:
+                    "Ubicaciones utilizadas para tarjetas virtuales.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "seplugins/cwcheat/mc",
+                            "Tarjetas virtuales en formato MCR"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "PSP Go",
+                description:
+                    "Partidas almacenadas en memoria interna.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "ef0:/PSP/SAVEDATA",
+                            "Partidas guardadas en memoria interna"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Ubicaciones de respaldo",
+                description:
+                    "Lugares recomendados para guardar copias de seguridad.",
+
+                items: [
+                    "USB",
+                    "PC",
+                    "Disco externo",
+                    "OneDrive",
+                    "Google Drive"
+                ]
+            },
+
+            {
+                title: "Aplicaciones compatibles",
+                description:
+                    "Herramientas útiles para administrar partidas.",
+
+                items: [
+                    "CWCheat",
+                    "Apollo Save Tool PSP",
+                    "PSP Save Data Manager",
+                    "PSXMemTool",
+                    "PSX2PSP"
+                ]
+            },
+
+            {
+                title: "Contenido que puede respaldarse",
+                description:
+                    "Elementos importantes de la consola.",
+
+                items: [
+                    "✅ Partidas de PSP",
+                    "✅ Juegos PS1 convertidos",
+                    "✅ Tarjetas virtuales PS1",
+                    "✅ Datos de homebrew",
+                    "✅ Configuraciones compatibles"
+                ]
+            },
+
+            {
+                title: "Recomendaciones",
+                description:
+                    "Buenas prácticas para conservar las partidas.",
+
+                items: [
+                    "✅ Mantener varias copias de seguridad.",
+                    "✅ Guardar respaldos antes de actualizar el firmware.",
+                    "✅ Verificar la restauración después de copiar.",
+                    "✅ Mantener una copia en PC.",
+                    "✅ Realizar copias periódicas."
+                ]
+            }
+
+        ]
+    }
 }
 ];
