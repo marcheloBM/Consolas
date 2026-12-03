@@ -80,14 +80,18 @@ let html = "";
                 
                 <div class="buttons">
 
-                    <a
-                        href="#"
-                        class="btn guide-btn"
-                        onclick="showGuide('${app.name}'); return false;">
-
-                        Guía
-
-                    </a>
+                    ${
+                        app.guide
+                        ? `
+                        <a
+                            href="#"
+                            class="btn guide-btn"
+                            onclick="showGuide('${app.name}'); return false;">
+                            Guía
+                        </a>
+                        `
+                        : ""
+                    }
 
                     ${
                         app.website
