@@ -8922,10 +8922,364 @@ const ps3Apps = [
     ],
   },
 },
+// Directorios PS3
+{
+    console: "PS3",
+    name: "Directorios PS3",
+    image: "img/PS3/Directorios.jpg",
 
+    description:
+        "Referencia de las carpetas utilizadas por PS3 para juegos, aplicaciones, actualizaciones, partidas guardadas, contenido multimedia y emulación.",
+
+    guide: {
+        function:
+            "Permite identificar la estructura de carpetas utilizada por juegos, gestores de copias, aplicaciones homebrew y contenido multimedia en dispositivos USB.",
+
+        compatibility: {
+            "USB FAT32": "✅ Compatible",
+            "HDD USB": "✅ Compatible",
+            "HEN": "✅ Compatible",
+            "CFW": "✅ Compatible",
+            "webMAN MOD": "✅ Compatible",
+            "multiMAN": "✅ Compatible"
+        },
+
+        requirements: [
+            "Pendrive o disco duro USB.",
+            "Formato FAT32 recomendado.",
+            "PS3 con HEN o CFW para funciones homebrew."
+        ],
+
+        installation: [
+            "Crear las carpetas necesarias en la raíz del dispositivo USB.",
+            "Copiar los juegos o archivos a la carpeta correspondiente.",
+            "Conectar el dispositivo a la PS3.",
+            "Actualizar el contenido desde la aplicación utilizada."
+        ],
+
+        usage:
+            "Cada carpeta tiene una función específica para juegos, aplicaciones, partidas guardadas, actualizaciones y contenido multimedia.",
+
+        notes:
+            "No todas las carpetas son obligatorias. Algunas son utilizadas únicamente por gestores de copias, emuladores o aplicaciones homebrew.",
+
+        details: [
+
+            {
+                title: "Juegos PS3",
+                description:
+                    "Carpetas utilizadas para juegos de PlayStation 3.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["GAMES", "Juegos PS3 en formato carpeta"],
+                        ["PS3ISO", "Juegos PS3 en formato ISO"],
+                        ["PS3", "Contenido estándar utilizado por la consola"]
+                    ]
+                }
+            },
+
+            {
+                title: "Juegos de otros sistemas PlayStation",
+                description:
+                    "Directorios utilizados por emuladores y gestores de copias.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["PS2ISO", "Juegos de PlayStation 2"],
+                        ["PSPISO", "Juegos de PSP"],
+                        ["PSXISO", "Juegos de PlayStation 1"]
+                    ]
+                }
+            },
+
+            {
+                title: "Partidas guardadas y respaldo",
+                description:
+                    "Carpetas utilizadas para partidas y copias de seguridad.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["PS3/EXPORT", "Copias de seguridad exportadas por PS3"],
+                        ["PS3/SAVEDATA", "Partidas guardadas de PS3"],
+                        ["PSP/SAVEDATA", "Partidas guardadas de PSP"]
+                    ]
+                }
+            },
+
+            {
+                title: "Actualizaciones y personalización",
+                description:
+                    "Contenido utilizado directamente por el sistema PS3.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["PS3/UPDATE", "Actualizaciones oficiales de PS3"],
+                        ["PS3/THEME", "Temas para instalar en PS3"],
+                        ["exdata", "Licencias RAP y EDAT"]
+                    ]
+                }
+            },
+
+            {
+                title: "Instalación de PKG",
+                description:
+                    "Contenido utilizado para instalar aplicaciones y juegos.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["packages", "Archivos PKG"],
+                        ["exdata", "Licencias necesarias para algunos contenidos"]
+                    ]
+                }
+            },
+
+            {
+                title: "Contenido multimedia",
+                description:
+                    "Carpetas detectadas por el sistema multimedia de PS3.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["MUSIC", "Archivos de música"],
+                        ["PICTURE", "Imágenes y fotografías"],
+                        ["VIDEO", "Vídeos y películas"]
+                    ]
+                }
+            },
+
+            {
+                title: "Emulación RetroArch",
+                description:
+                    "La carpeta ROMS puede organizar los juegos por sistema.",
+
+                items: [
+                    "ATARI 2600",
+                    "ATARI 7800",
+                    "ATARI Lynx",
+                    "Bandai WonderSwan",
+                    "Bandai WonderSwan Color",
+                    "FB Alpha",
+                    "MAME 2003",
+                    "NEC PC Engine",
+                    "NEC PC Engine CD",
+                    "NEC SuperGrafx",
+                    "NEC TurboGrafx 16",
+                    "Nintendo Famicom",
+                    "Nintendo Game Boy",
+                    "Nintendo Game Boy Color",
+                    "Nintendo Game Boy Advance",
+                    "Nintendo Entertainment System (NES)",
+                    "Super Famicom",
+                    "Super Nintendo (SNES)",
+                    "Nintendo Virtual Boy",
+                    "Sega Game Gear",
+                    "Sega Master System",
+                    "Sega Mega Drive / Genesis",
+                    "Sega Mega-CD",
+                    "Sega SG-1000",
+                    "SNK Neo Geo Pocket",
+                    "SNK Neo Geo Pocket Color"
+                ]
+            },
+
+            {
+                title: "Sistema de archivos recomendado",
+                description:
+                    "Formatos más utilizados actualmente en PS3.",
+
+                items: [
+                    "✅ FAT32 es el formato más compatible.",
+                    "✅ Compatible con HEN, CFW, multiMAN y webMAN MOD.",
+                    "✅ Recomendado para actualizaciones y partidas guardadas.",
+                    "⚠️ Los archivos individuales superiores a 4 GB requieren métodos especiales o NTFS.",
+                    "⚠️ Algunas aplicaciones homebrew son las encargadas de leer NTFS o exFAT."
+                ]
+            }
+
+        ]
+    }
+},
+// Save Data PS3
+{
+    console: "PS3",
+    name: "Save Data PS3",
+    image: "img/PS3/SaveData.jpg",
+
+    description:
+        "Ubicación de partidas guardadas, tarjetas virtuales y respaldos utilizados por PlayStation 3.",
+
+    guide: {
+        function:
+            "Permite localizar, respaldar y restaurar partidas guardadas de PS3, PSP, PS1 y PS2 almacenadas en la consola.",
+
+        compatibility: {
+            "Firmware Oficial": "✅ Compatible",
+            "HEN": "✅ Compatible",
+            "CFW": "✅ Compatible",
+            "Apollo Save Tool": "✅ Compatible",
+            "webMAN MOD": "✅ Compatible"
+        },
+
+        requirements: [
+            "PS3 con acceso al almacenamiento interno.",
+            "Administrador de archivos o FTP.",
+            "Dispositivo USB para respaldos."
+        ],
+
+        installation: [
+            "Acceder al almacenamiento interno mediante FTP o administrador de archivos.",
+            "Copiar las carpetas de guardado a un USB o PC.",
+            "Restaurar las carpetas cuando sea necesario."
+        ],
+
+        usage:
+            "Las partidas guardadas pueden copiarse manualmente o mediante herramientas como Apollo Save Tool.",
+
+        notes:
+            "Se recomienda mantener varias copias de seguridad de las partidas importantes antes de modificar el sistema o cambiar el disco duro.",
+
+        details: [
+
+            {
+                title: "Partidas Guardadas de PS3",
+                description:
+                    "Ubicación principal de los save data de PlayStation 3.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "/dev_hdd0/home/00000001/savedata",
+                            "Partidas guardadas de PS3"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Partidas PSP",
+                description:
+                    "Datos guardados utilizados por juegos y minis de PSP.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "/dev_hdd0/home/00000001/minis_savedata",
+                            "Partidas guardadas de PSP"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Tarjetas Virtuales PS1",
+                description:
+                    "Memorias virtuales utilizadas por juegos de PlayStation 1.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "/dev_hdd0/savedata/vmc",
+                            "Tarjetas de memoria virtuales PS1"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Partidas PS2",
+                description:
+                    "Datos utilizados por PS2 Classics y PS2 Classics Placeholder.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "/dev_hdd0/home/00000001/ps2emu2_savedata",
+                            "Partidas guardadas de PS2"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Respaldo mediante USB",
+                description:
+                    "Ubicación utilizada por la consola para exportar partidas.",
+
+                table: {
+                    headers: ["Ruta USB", "Descripción"],
+                    rows: [
+                        [
+                            "PS3/EXPORT",
+                            "Copias de seguridad"
+                        ],
+                        [
+                            "PS3/SAVEDATA",
+                            "Partidas exportadas de PS3"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Aplicaciones compatibles",
+                description:
+                    "Herramientas útiles para administrar save data.",
+
+                items: [
+                    "Apollo Save Tool",
+                    "webMAN MOD",
+                    "multiMAN",
+                    "IRISMAN",
+                    "FTP Server",
+                    "File Manager"
+                ]
+            },
+
+            {
+                title: "Contenido que puede respaldarse",
+                description:
+                    "Tipos de datos soportados.",
+
+                items: [
+                    "✅ Partidas de PS3",
+                    "✅ Partidas de PSP",
+                    "✅ Tarjetas virtuales PS1",
+                    "✅ Partidas de PS2 Classics",
+                    "✅ Datos de usuario",
+                    "✅ Configuraciones compatibles"
+                ]
+            },
+
+            {
+                title: "Recomendaciones",
+                description:
+                    "Buenas prácticas para conservar partidas.",
+
+                items: [
+                    "✅ Mantener un respaldo en PC.",
+                    "✅ Mantener un respaldo en USB.",
+                    "✅ Respaldar antes de cambiar el disco duro.",
+                    "✅ Respaldar antes de actualizar HEN o CFW.",
+                    "✅ Verificar la integridad de las partidas restauradas."
+                ]
+            }
+
+        ]
+    }
+},
   //Falta
   //06- FTP - Retro Online - UMS
   //08- SABÍAS QUE EL SERIAL de tu PS3 TE PUEDE SERVIR PARA ALGO
-  //SaveData Consolas PS1 a PS3
   //Compatividad PS1,PS2,PSP Revisar si es necesario
 ];

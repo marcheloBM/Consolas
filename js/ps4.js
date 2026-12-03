@@ -12322,4 +12322,359 @@ const ps4Apps = [
     ],
   },
 },
+// Directorios PS4
+{
+    console: "PS4",
+    name: "Directorios USB PS4",
+    image: "img/PS4/Directorios.jpg",
+
+    description:
+        "Referencia de las carpetas utilizadas por PlayStation 4 para actualizaciones, partidas guardadas, capturas, copias de seguridad y contenido RetroArch.",
+
+    guide: {
+        function:
+            "Permite identificar la estructura de carpetas utilizada por PS4 para respaldos, actualizaciones, capturas multimedia y contenido de emulación.",
+
+        compatibility: {
+            "USB": "✅ Compatible",
+            "Disco duro USB": "✅ Compatible",
+            "Firmware Oficial": "✅ Compatible",
+            "GoldHEN": "✅ Compatible",
+            "RetroArch": "✅ Compatible"
+        },
+
+        requirements: [
+            "Pendrive o disco duro USB.",
+            "Formato exFAT o FAT32.",
+            "PS4 con acceso a almacenamiento USB."
+        ],
+
+        installation: [
+            "Crear las carpetas necesarias en la raíz del dispositivo.",
+            "Copiar los archivos a la ubicación correspondiente.",
+            "Conectar el dispositivo a la PS4.",
+            "Importar o utilizar el contenido desde el sistema o aplicación compatible."
+        ],
+
+        usage:
+            "Las carpetas se utilizan para actualizaciones, partidas guardadas, capturas multimedia, respaldos y emulación mediante RetroArch.",
+
+        notes:
+            "No todas las carpetas son obligatorias. Algunas solamente son utilizadas por RetroArch o funciones específicas de la consola.",
+
+        details: [
+
+            {
+                title: "Directorio principal PS4",
+                description:
+                    "Carpetas utilizadas directamente por el sistema PlayStation 4.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["PS4/EXPORT", "Copias de seguridad exportadas"],
+                        ["PS4/SAVEDATA", "Partidas guardadas"],
+                        ["PS4/SHARE", "Capturas y vídeos"],
+                        ["PS4/UPDATE", "Actualizaciones del sistema"]
+                    ]
+                }
+            },
+
+            {
+                title: "Copias de seguridad",
+                description:
+                    "Utilizado por la función de respaldo de PS4.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        ["PS4/EXPORT/BACKUP", "Copias de seguridad completas de PS4"]
+                    ]
+                }
+            },
+
+            {
+                title: "Partidas guardadas",
+                description:
+                    "Ubicación utilizada para respaldar y restaurar partidas.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        ["PS4/SAVEDATA", "Partidas guardadas de PlayStation 4"]
+                    ]
+                }
+            },
+
+            {
+                title: "Capturas multimedia",
+                description:
+                    "Contenido generado por la función SHARE de la consola.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        ["PS4/SHARE/Screenshots", "Capturas de pantalla"],
+                        ["PS4/SHARE/Video Clips", "Vídeos grabados"]
+                    ]
+                }
+            },
+
+            {
+                title: "Actualizaciones",
+                description:
+                    "Archivos de actualización manual del sistema.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        ["PS4/UPDATE", "Archivos de firmware PS4"]
+                    ]
+                }
+            },
+
+            {
+                title: "RetroArch PS4",
+                description:
+                    "Estructura básica utilizada por RetroArch.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["assets", "Recursos de la interfaz"],
+                        ["playlists", "Listas de juegos"],
+                        ["roms", "ROMs y contenido"],
+                        ["thumbnails", "Miniaturas e imágenes"],
+                        ["retroarch.cfg", "Configuración principal"]
+                    ]
+                }
+            },
+
+            {
+                title: "Sistemas RetroArch",
+                description:
+                    "Ejemplo de organización recomendada dentro de la carpeta ROMS.",
+
+                items: [
+                    "ATARI 2600",
+                    "ATARI 7800",
+                    "ATARI Lynx",
+                    "Bandai WonderSwan",
+                    "Bandai WonderSwan Color",
+                    "FB Alpha",
+                    "MAME 2003",
+                    "NEC PC Engine",
+                    "NEC PC Engine CD",
+                    "NEC SuperGrafx",
+                    "NEC TurboGrafx 16",
+                    "NEC TurboGrafx CD",
+                    "Nintendo Famicom",
+                    "Nintendo Family Computer Disk System",
+                    "Nintendo Game Boy",
+                    "Nintendo Game Boy Color",
+                    "Nintendo Game Boy Advance",
+                    "Nintendo NES",
+                    "Nintendo Super Famicom",
+                    "Nintendo SNES",
+                    "Nintendo Virtual Boy",
+                    "Sega Game Gear",
+                    "Sega Master System",
+                    "Sega Mega Drive / Genesis",
+                    "Sega Mega-CD",
+                    "Sega SG-1000",
+                    "SNK Neo Geo Pocket",
+                    "SNK Neo Geo Pocket Color"
+                ]
+            },
+
+            {
+                title: "Contenido multimedia",
+                description:
+                    "Directorios opcionales utilizados para almacenar contenido.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["IMAGES", "Imágenes y fotografías"],
+                        ["PS4", "Contenido general de PlayStation 4"],
+                        ["retroarchps4", "Contenido de RetroArch"]
+                    ]
+                }
+            },
+
+            {
+                title: "Sistema de archivos recomendado",
+                description:
+                    "Formatos soportados habitualmente por PS4.",
+
+                items: [
+                    "✅ exFAT recomendado para archivos grandes.",
+                    "✅ FAT32 compatible para contenido básico.",
+                    "✅ Ideal para respaldos y capturas multimedia.",
+                    "✅ Compatible con RetroArch.",
+                    "⚠️ FAT32 tiene límite de 4 GB por archivo."
+                ]
+            }
+
+        ]
+    }
+},
+// Save Data PS4
+{
+    console: "PS4",
+    name: "Save Data PS4",
+    image: "img/PS4/SaveData.jpg",
+
+    description:
+        "Ubicación de partidas guardadas, respaldos USB y datos de usuario utilizados por PlayStation 4.",
+
+    guide: {
+        function:
+            "Permite localizar, respaldar y restaurar partidas guardadas de PlayStation 4 mediante almacenamiento USB o acceso al sistema.",
+
+        compatibility: {
+            "Firmware Oficial": "✅ Compatible",
+            "GoldHEN": "✅ Compatible",
+            "USB": "✅ Compatible",
+            "Apollo Save Tool": "✅ Compatible"
+        },
+
+        requirements: [
+            "PS4 con acceso a almacenamiento USB.",
+            "Dispositivo USB FAT32 o exFAT.",
+            "Opcional: FTP o explorador de archivos."
+        ],
+
+        installation: [
+            "Conectar un dispositivo USB.",
+            "Copiar las partidas mediante las opciones del sistema o herramientas compatibles.",
+            "Guardar una copia adicional en PC."
+        ],
+
+        usage:
+            "Permite realizar respaldos de partidas guardadas y restaurarlas posteriormente.",
+
+        notes:
+            "Es recomendable mantener varias copias de seguridad antes de actualizar firmware, reinstalar el sistema o reemplazar el disco duro.",
+
+        details: [
+
+            {
+                title: "Partidas Guardadas PS4",
+                description:
+                    "Ubicación principal de los datos de guardado.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "/user/home/12926a70/savedata",
+                            "Partidas guardadas de PS4"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Respaldo USB",
+                description:
+                    "Directorios utilizados al exportar datos desde PlayStation 4.",
+
+                table: {
+                    headers: ["Ruta USB", "Descripción"],
+                    rows: [
+                        [
+                            "PS4/SAVEDATA",
+                            "Partidas exportadas por la consola"
+                        ],
+                        [
+                            "PS4/EXPORT/BACKUP",
+                            "Copias de seguridad completas"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Contenido incluido en los respaldos",
+                description:
+                    "Datos que normalmente pueden protegerse mediante copia de seguridad.",
+
+                items: [
+                    "Partidas guardadas.",
+                    "Perfiles de usuario compatibles.",
+                    "Configuraciones de algunas aplicaciones.",
+                    "Datos de juegos compatibles.",
+                    "Información de aplicaciones compatibles."
+                ]
+            },
+
+            {
+                title: "Aplicaciones compatibles",
+                description:
+                    "Herramientas útiles para gestionar partidas.",
+
+                items: [
+                    "Apollo Save Tool",
+                    "FTP Server",
+                    "PS4 Explorer",
+                    "GoldHEN",
+                    "File Browser"
+                ]
+            },
+
+            {
+                title: "Ubicaciones relacionadas",
+                description:
+                    "Directorios frecuentemente utilizados junto con las partidas.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "PS4/SHARE/Screenshots",
+                            "Capturas de pantalla"
+                        ],
+                        [
+                            "PS4/SHARE/Video Clips",
+                            "Vídeos grabados"
+                        ],
+                        [
+                            "PS4/EXPORT/BACKUP",
+                            "Respaldos completos"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Procedimiento recomendado",
+                description:
+                    "Buenas prácticas para conservar las partidas.",
+
+                items: [
+                    "✅ Mantener un respaldo en USB.",
+                    "✅ Mantener una segunda copia en PC.",
+                    "✅ Verificar la restauración antes de eliminar el respaldo original.",
+                    "✅ Guardar respaldos antes de cambiar el disco duro.",
+                    "✅ Guardar respaldos antes de actualizar el sistema."
+                ]
+            },
+
+            {
+                title: "Formato recomendado",
+                description:
+                    "Sistemas de archivos utilizados habitualmente.",
+
+                items: [
+                    "✅ exFAT recomendado.",
+                    "✅ FAT32 compatible.",
+                    "✅ Compatible con capturas y partidas.",
+                    "⚠️ FAT32 limita los archivos a 4 GB."
+                ]
+            }
+
+        ]
+    }
+}
 ];

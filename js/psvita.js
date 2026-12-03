@@ -4896,4 +4896,324 @@ const psvitaApps = [
     ],
   },
 },
+// Directorios PS Vita
+{
+    console: "PS Vita",
+    name: "Directorios PS Vita (Memoria Sony y SD2Vita)",
+    image: "img/PSVITA/Directorios.jpg",
+
+    description:
+        "Referencia de las carpetas más utilizadas en tarjetas de memoria oficiales, SD2Vita y almacenamiento interno de PS Vita.",
+
+    guide: {
+        function:
+            "Permite identificar los directorios utilizados por aplicaciones, juegos, emuladores, copias de seguridad y contenido multimedia en PlayStation Vita.",
+
+        compatibility: {
+            "Memoria Oficial": "✅ Compatible",
+            "SD2Vita": "✅ Compatible",
+            "PS Vita 1000": "✅ Compatible",
+            "PS Vita 2000": "✅ Compatible",
+            "VitaShell": "✅ Compatible"
+        },
+
+        requirements: [
+            "PS Vita con VitaShell.",
+            "Memoria oficial Sony o SD2Vita.",
+            "Acceso a ux0:, uma0: o imc0:."
+        ],
+
+        installation: [
+            "Acceder al sistema mediante VitaShell.",
+            "Identificar la unidad utilizada por la consola.",
+            "Copiar los archivos a la carpeta correspondiente."
+        ],
+
+        usage:
+            "Las mismas carpetas pueden encontrarse en ux0:, uma0: o imc0:, dependiendo de cómo esté configurado el almacenamiento.",
+
+        notes:
+            "ux0: suele ser la unidad principal donde se instalan juegos y aplicaciones. En configuraciones SD2Vita normalmente la microSD se monta como ux0:.",
+
+        details: [
+
+            {
+                title: "Unidades de almacenamiento",
+                description:
+                    "Ubicaciones más comunes en PS Vita.",
+
+                table: {
+                    headers: ["Unidad", "Descripción"],
+                    rows: [
+                        ["ux0:", "Almacenamiento principal"],
+                        ["uma0:", "Almacenamiento secundario"],
+                        ["imc0:", "Memoria interna de Vita 2000"],
+                        ["ur0:", "Configuración del sistema"]
+                    ]
+                }
+            },
+
+            {
+                title: "Aplicaciones y juegos",
+                description:
+                    "Carpetas utilizadas por el sistema y homebrew.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["app", "Juegos y aplicaciones instaladas"],
+                        ["patch", "Actualizaciones de juegos"],
+                        ["addcont", "DLC y contenido adicional"],
+                        ["license", "Licencias de aplicaciones"],
+                        ["user", "Datos de usuario"]
+                    ]
+                }
+            },
+
+            {
+                title: "Homebrew",
+                description:
+                    "Directorios utilizados por aplicaciones caseras.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["data", "Datos de aplicaciones homebrew"],
+                        ["tai", "Plugins y configuración"],
+                        ["vpk", "Instaladores VPK"],
+                        ["pkgj", "Contenido utilizado por PKGj"]
+                    ]
+                }
+            },
+
+            {
+                title: "RetroArch",
+                description:
+                    "Estructura básica recomendada para RetroArch.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["assets", "Recursos de interfaz"],
+                        ["playlists", "Listas de juegos"],
+                        ["roms", "ROMs y juegos"],
+                        ["thumbnails", "Carátulas"],
+                        ["retroarch.cfg", "Configuración principal"]
+                    ]
+                }
+            },
+
+            {
+                title: "Sistemas RetroArch",
+                description:
+                    "Organización recomendada de la carpeta roms.",
+
+                items: [
+                    "Atari 2600",
+                    "Atari 7800",
+                    "Atari Lynx",
+                    "Game Boy",
+                    "Game Boy Color",
+                    "Game Boy Advance",
+                    "NES",
+                    "SNES",
+                    "Nintendo 64",
+                    "Virtual Boy",
+                    "Master System",
+                    "Game Gear",
+                    "Mega Drive",
+                    "Mega CD",
+                    "Neo Geo",
+                    "Neo Geo Pocket",
+                    "PC Engine",
+                    "TurboGrafx-16",
+                    "WonderSwan"
+                ]
+            },
+
+            {
+                title: "Contenido multimedia",
+                description:
+                    "Directorios utilizados por PS Vita.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["music", "Archivos de música"],
+                        ["picture", "Imágenes"],
+                        ["video", "Vídeos"],
+                        ["download", "Descargas"]
+                    ]
+                }
+            },
+
+            {
+                title: "Configuraciones habituales",
+                description:
+                    "Ejemplos según el almacenamiento utilizado.",
+
+                items: [
+                    "PS Vita sin SD2Vita: ux0: normalmente corresponde a la memoria Sony.",
+                    "PS Vita con SD2Vita: ux0: normalmente corresponde a la microSD.",
+                    "La memoria Sony suele pasar a uma0: cuando se usa SD2Vita.",
+                    "En PS Vita 2000 la memoria interna suele aparecer como imc0:.",
+                    "La carpeta ur0: normalmente contiene los plugins y configuraciones más importantes."
+                ]
+            }
+
+        ]
+    }
+},
+// Save Data PS Vita
+{
+    console: "PS Vita",
+    name: "Save Data PS Vita",
+    image: "img/PSVITA/SaveData.jpg",
+
+    description:
+        "Ubicación de partidas guardadas de PS Vita, Adrenaline (PSP) y Apollo Save Tool.",
+
+    guide: {
+        function:
+            "Permite localizar, respaldar y restaurar partidas guardadas almacenadas en PS Vita, SD2Vita, memoria oficial Sony y Adrenaline.",
+
+        compatibility: {
+            "PS Vita 1000": "✅ Compatible",
+            "PS Vita 2000": "✅ Compatible",
+            "Memoria Sony": "✅ Compatible",
+            "SD2Vita": "✅ Compatible",
+            "VitaShell": "✅ Compatible",
+            "Apollo Save Tool": "✅ Compatible",
+            "Adrenaline": "✅ Compatible"
+        },
+
+        requirements: [
+            "PS Vita con VitaShell.",
+            "Memoria Sony o SD2Vita.",
+            "Opcional: Apollo Save Tool.",
+            "Opcional: Adrenaline."
+        ],
+
+        installation: [
+            "Abrir VitaShell.",
+            "Acceder a la unidad ux0:.",
+            "Realizar copia de las carpetas de guardado.",
+            "Guardar los respaldos en PC o almacenamiento externo."
+        ],
+
+        usage:
+            "Permite realizar copias de seguridad y restaurar partidas de PS Vita y PSP.",
+
+        notes:
+            "Se recomienda respaldar periódicamente las partidas antes de actualizar plugins, cambiar tarjetas SD2Vita o reinstalar aplicaciones.",
+
+        details: [
+
+            {
+                title: "Partidas Guardadas de PS Vita",
+                description:
+                    "Ubicación principal de los datos de guardado.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "ux0:user",
+                            "Datos de usuario y partidas guardadas"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Apollo Save Tool",
+                description:
+                    "Ubicación utilizada por Apollo para exportar e importar partidas.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "ux0:data/savegames",
+                            "Partidas administradas por Apollo Save Tool"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Adrenaline (PSP)",
+                description:
+                    "Ubicación de partidas PSP ejecutadas mediante Adrenaline.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "ux0:/pspemu/PSP/SAVEDATA",
+                            "Partidas de PSP"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Contenido que puede respaldarse",
+                description:
+                    "Datos recomendados para copia de seguridad.",
+
+                items: [
+                    "✅ Partidas de PS Vita",
+                    "✅ Partidas de PSP (Adrenaline)",
+                    "✅ Datos de Apollo Save Tool",
+                    "✅ Configuraciones de aplicaciones",
+                    "✅ Datos de usuario"
+                ]
+            },
+
+            {
+                title: "Aplicaciones compatibles",
+                description:
+                    "Herramientas recomendadas para administrar partidas.",
+
+                items: [
+                    "VitaShell",
+                    "Apollo Save Tool",
+                    "Adrenaline",
+                    "Save Manager",
+                    "FTP Server"
+                ]
+            },
+
+            {
+                title: "SD2Vita y Memoria Oficial",
+                description:
+                    "Ubicaciones habituales según la configuración.",
+
+                items: [
+                    "ux0: normalmente contiene las partidas principales.",
+                    "Con SD2Vita, la microSD suele montarse como ux0:.",
+                    "La memoria Sony puede pasar a uma0:.",
+                    "Las rutas de guardado siguen siendo las mismas aunque cambie la unidad física.",
+                    "Es recomendable respaldar tanto ux0: como uma0:."
+                ]
+            },
+
+            {
+                title: "Respaldo recomendado",
+                description:
+                    "Buenas prácticas para conservar las partidas.",
+
+                items: [
+                    "✅ Mantener una copia en PC.",
+                    "✅ Mantener una copia en la nube.",
+                    "✅ Respaldar antes de actualizar plugins.",
+                    "✅ Respaldar antes de cambiar la SD2Vita.",
+                    "✅ Verificar los archivos después de restaurarlos."
+                ]
+            }
+
+        ]
+    }
+}
 ];

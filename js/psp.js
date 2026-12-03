@@ -3120,4 +3120,345 @@ const pspApps = [
     ],
   },
 },
+// Directorios PSP
+{
+    console: "PSP",
+    name: "Directorios PSP",
+    image: "img/PSP/Directorios.jpg",
+
+    description:
+        "Referencia de las carpetas utilizadas por PSP para juegos, homebrew, emuladores, multimedia y partidas guardadas.",
+
+    guide: {
+        function:
+            "Permite identificar la estructura de carpetas utilizada por la PSP para aplicaciones, juegos, plugins, emuladores y contenido multimedia.",
+
+        compatibility: {
+            "PSP 1000": "✅ Compatible",
+            "PSP 2000": "✅ Compatible",
+            "PSP 3000": "✅ Compatible",
+            "PSP Go": "✅ Compatible",
+            "PSP Street": "✅ Compatible"
+        },
+
+        requirements: [
+            "Memory Stick Pro Duo o almacenamiento PSP Go.",
+            "Acceso USB o lector de tarjetas.",
+            "Opcional: Custom Firmware para homebrew."
+        ],
+
+        installation: [
+            "Conectar la PSP por USB.",
+            "Abrir la unidad de almacenamiento.",
+            "Copiar los archivos a la carpeta correspondiente."
+        ],
+
+        usage:
+            "Las carpetas se utilizan para juegos, aplicaciones, emuladores, plugins, música, vídeos y partidas guardadas.",
+
+        notes:
+            "Algunas carpetas son creadas automáticamente por el sistema. Otras aparecen al instalar aplicaciones o Custom Firmware.",
+
+        details: [
+
+            {
+                title: "Carpetas principales de PSP",
+                description:
+                    "Directorios generados por el sistema.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["PSP/GAME", "Homebrew y aplicaciones"],
+                        ["PSP/SAVEDATA", "Partidas guardadas"],
+                        ["PSP/PHOTO", "Fotografías"],
+                        ["PSP/MUSIC", "Música"],
+                        ["PSP/VIDEO", "Vídeos"],
+                        ["PSP/THEME", "Temas PTF"],
+                        ["PSP/COMMON", "Datos compartidos por aplicaciones"]
+                    ]
+                }
+            },
+
+            {
+                title: "Juegos PSP",
+                description:
+                    "Ubicación de copias de seguridad y juegos.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["ISO", "Juegos PSP en formato ISO"],
+                        ["PSP/GAME", "Juegos PSN y homebrew"],
+                        ["VIDEO", "UMD Video convertidos"]
+                    ]
+                }
+            },
+
+            {
+                title: "Juegos de PlayStation 1",
+                description:
+                    "Ubicación utilizada por POPS.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["PSP/GAME", "EBOOT.PBP de PS1"],
+                        ["PSP/SAVEDATA", "Tarjetas virtuales y partidas"]
+                    ]
+                }
+            },
+
+            {
+                title: "Plugins",
+                description:
+                    "Directorios utilizados por los Custom Firmware.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["seplugins", "Plugins PSP"],
+                        ["vsh.txt", "Plugins para el XMB"],
+                        ["game.txt", "Plugins para juegos PSP"],
+                        ["pops.txt", "Plugins para juegos PS1"]
+                    ]
+                }
+            },
+
+            {
+                title: "Emuladores",
+                description:
+                    "Organización recomendada para ROMs.",
+
+                items: [
+                    "Atari 2600",
+                    "Game Boy",
+                    "Game Boy Color",
+                    "Game Boy Advance",
+                    "NES",
+                    "SNES",
+                    "Master System",
+                    "Game Gear",
+                    "Mega Drive",
+                    "Neo Geo",
+                    "MAME",
+                    "PC Engine",
+                    "Nintendo 64"
+                ]
+            },
+
+            {
+                title: "Contenido Multimedia",
+                description:
+                    "Directorios utilizados por el sistema PSP.",
+
+                table: {
+                    headers: ["Carpeta", "Descripción"],
+                    rows: [
+                        ["MUSIC", "Música"],
+                        ["PICTURE", "Imágenes"],
+                        ["VIDEO", "Vídeos"],
+                        ["MP_ROOT", "Vídeos y música compatibles con PSP"]
+                    ]
+                }
+            },
+
+            {
+                title: "PSP Go",
+                description:
+                    "Particularidades del almacenamiento interno.",
+
+                items: [
+                    "Puede utilizar almacenamiento interno además de Memory Stick M2.",
+                    "Las carpetas son prácticamente idénticas a las de otros modelos.",
+                    "Los plugins pueden utilizar rutas ef0: en lugar de ms0:.",
+                    "Los juegos ISO pueden almacenarse en la memoria interna."
+                ]
+            },
+
+            {
+                title: "Sistema de archivos recomendado",
+                description:
+                    "Formato compatible con PSP.",
+
+                items: [
+                    "✅ FAT32.",
+                    "✅ Compatible con todos los modelos PSP.",
+                    "✅ Compatible con juegos ISO, homebrew y plugins.",
+                    "⚠️ exFAT no es compatible con PSP.",
+                    "⚠️ NTFS no es compatible con PSP."
+                ]
+            }
+
+        ]
+    }
+},
+// Save Data PSP
+{
+    console: "PSP",
+    name: "Save Data PSP",
+    image: "img/PSP/SaveData.jpg",
+
+    description:
+        "Ubicación de partidas guardadas, tarjetas virtuales de PS1 y respaldos utilizados en PSP.",
+
+    guide: {
+        function:
+            "Permite localizar, respaldar y restaurar partidas guardadas de PSP y PlayStation 1 almacenadas en la Memory Stick o memoria interna.",
+
+        compatibility: {
+            "PSP 1000": "✅ Compatible",
+            "PSP 2000": "✅ Compatible",
+            "PSP 3000": "✅ Compatible",
+            "PSP Go": "✅ Compatible",
+            "Custom Firmware": "✅ Compatible"
+        },
+
+        requirements: [
+            "Memory Stick o memoria interna PSP Go.",
+            "Cable USB o lector de tarjetas.",
+            "Opcional: Custom Firmware."
+        ],
+
+        installation: [
+            "Conectar la PSP al PC mediante USB.",
+            "Acceder a la Memory Stick.",
+            "Copiar las carpetas de guardado a una ubicación segura."
+        ],
+
+        usage:
+            "Permite realizar copias de seguridad y restaurar partidas guardadas de PSP y juegos de PlayStation 1.",
+
+        notes:
+            "Se recomienda conservar siempre una copia de seguridad antes de modificar, formatear o actualizar la consola.",
+
+        details: [
+
+            {
+                title: "Partidas Guardadas PSP",
+                description:
+                    "Ubicación principal de los save data.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "PSP/SAVEDATA",
+                            "Partidas guardadas de PSP"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Juegos PS1 (POPS)",
+                description:
+                    "Datos utilizados por los juegos de PlayStation 1.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "PSP/SAVEDATA",
+                            "Tarjetas virtuales y partidas de PS1"
+                        ],
+                        [
+                            "PSP/GAME",
+                            "EBOOT.PBP de juegos PS1"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "CWCheat",
+                description:
+                    "Ubicaciones utilizadas para tarjetas virtuales.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "seplugins/cwcheat/mc",
+                            "Tarjetas virtuales en formato MCR"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "PSP Go",
+                description:
+                    "Partidas almacenadas en memoria interna.",
+
+                table: {
+                    headers: ["Ruta", "Descripción"],
+                    rows: [
+                        [
+                            "ef0:/PSP/SAVEDATA",
+                            "Partidas guardadas en memoria interna"
+                        ]
+                    ]
+                }
+            },
+
+            {
+                title: "Ubicaciones de respaldo",
+                description:
+                    "Lugares recomendados para guardar copias de seguridad.",
+
+                items: [
+                    "USB",
+                    "PC",
+                    "Disco externo",
+                    "OneDrive",
+                    "Google Drive"
+                ]
+            },
+
+            {
+                title: "Aplicaciones compatibles",
+                description:
+                    "Herramientas útiles para administrar partidas.",
+
+                items: [
+                    "CWCheat",
+                    "Apollo Save Tool PSP",
+                    "PSP Save Data Manager",
+                    "PSXMemTool",
+                    "PSX2PSP"
+                ]
+            },
+
+            {
+                title: "Contenido que puede respaldarse",
+                description:
+                    "Elementos importantes de la consola.",
+
+                items: [
+                    "✅ Partidas de PSP",
+                    "✅ Juegos PS1 convertidos",
+                    "✅ Tarjetas virtuales PS1",
+                    "✅ Datos de homebrew",
+                    "✅ Configuraciones compatibles"
+                ]
+            },
+
+            {
+                title: "Recomendaciones",
+                description:
+                    "Buenas prácticas para conservar las partidas.",
+
+                items: [
+                    "✅ Mantener varias copias de seguridad.",
+                    "✅ Guardar respaldos antes de actualizar el firmware.",
+                    "✅ Verificar la restauración después de copiar.",
+                    "✅ Mantener una copia en PC.",
+                    "✅ Realizar copias periódicas."
+                ]
+            }
+
+        ]
+    }
+}
 ];
