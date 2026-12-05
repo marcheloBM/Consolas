@@ -669,7 +669,7 @@ const psvitaHelp = [
 {
     console: "PS Vita",
     name: "Directorios PS Vita (Memoria Sony y SD2Vita)",
-    image: "img/PSVITA/Directorios.jpg",
+    image: "img/PSVita/Directorios.jpg",
 
     description:
         "Referencia de las carpetas más utilizadas en tarjetas de memoria oficiales, SD2Vita y almacenamiento interno de PS Vita.",
@@ -837,7 +837,7 @@ const psvitaHelp = [
 {
     console: "PS Vita",
     name: "Save Data PS Vita",
-    image: "img/PSVITA/SaveData.jpg",
+    image: "img/PSVita/SaveData.jpg",
 
     description:
         "Ubicación de partidas guardadas de PS Vita, Adrenaline (PSP) y Apollo Save Tool.",
