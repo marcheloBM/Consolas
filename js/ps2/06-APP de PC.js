@@ -381,7 +381,7 @@ const ps2APPdePC = [
 
     name: "USBUtil",
 
-    image: "img/PS2/USBUtil.jpg",
+    image: "img/PS2/USBUTIL.jpg",
 
     description:
       "Herramienta para preparar juegos de PS2 desde imágenes ISO y gestionarlos en una unidad USB FAT32 mediante el formato de juegos USB de OPL.",

@@ -219,7 +219,7 @@ const ps2Help = [
 
     name: "conf_apps.BAT y title.cfg_maker.BAT",
 
-    image: "img/PS2/.bat.jpg",
+    image: "img/PS2/bat.jpg",
 
     description:
       "Scripts de Windows para automatizar la configuración del menú APPS de OPL: generar conf_apps.cfg o crear carpetas de configuración por aplicación.",
