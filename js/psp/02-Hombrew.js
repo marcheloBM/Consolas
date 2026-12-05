@@ -92,7 +92,7 @@ const pspHombrew = [
 
     name: "AirCrack-PSP (referencia histórica)",
 
-    image: "img/PSP/AirCrackPSP.jpg",
+    image: "img/PSP/AircrackPSP.jpg",
 
     description:
         "Referencia informativa sobre una antigua herramienta de análisis Wi-Fi para PSP. No se incluyen descargas ni instrucciones para capturar tráfico o recuperar claves.",
